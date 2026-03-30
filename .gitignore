@@ -1,0 +1,52 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# Build output
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Test coverage
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Miscellaneous
+*.swp
+*.bak
+*.tmp
+*.temp
+*.old
+*.orig
+*.rej
+*.swo
+*.err
+*.pid
+*.seed
+*.pid.lock
+
+# Generated files
+*.min.js
+*.map
+*.d.ts
+
+# Static files
+public/favicon.svg
+public/icons.svg
